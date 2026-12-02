@@ -28,6 +28,7 @@ while ($listener.IsListening) {
             ".jpeg" { $response.ContentType = "image/jpeg" }
             ".gif"  { $response.ContentType = "image/gif" }
             ".svg"  { $response.ContentType = "image/svg+xml" }
+            ".mp3"  { $response.ContentType = "audio/mpeg" }
             default { $response.ContentType = "application/octet-stream" }
         }
         
